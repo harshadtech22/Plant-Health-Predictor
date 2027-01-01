@@ -22,7 +22,7 @@ A deep learning-based plant disease detection system that classifies leaf images
 
 Due to GitHub file size limits, the dataset (and large model files, if applicable) are hosted on Google Drive:
 
-- **Dataset:** [Download Dataset from Google Drive]([YOUR_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/drive/folders/1M2M7UkXNoYtXksolV0uX6ZyC_mCbJukP?usp=drive_link))
+- **Dataset:** [Download Dataset from Google Drive](https://drive.google.com/drive/folders/1M2M7UkXNoYtXksolV0uX6ZyC_mCbJukP?usp=drive_link)
 - **Model File:** Place `new_plant_model.keras` in the project root directory (or update `MODEL_PATH` in the scripts).
 
 ---
