@@ -1,0 +1,11 @@
+uploads/
+dataset/
+.venv/
+.venv-1/
+venv/
+.vscode/
+__pycache__/
+uploads/
+*.log
+*.zip
+*.csv
